@@ -1,0 +1,12 @@
+Bạn đóng vai trò là một IT Consultant & System Analyst độc lập.
+
+Tạo cho tôi SRS về hệ thống quản lý khách sạn và resort 
+Chỉ yêu cầu tạo project API. Yêu cầu chi tiết các thành phần cần tạo 
+		trong SRS. Vẽ lược đồ mô hình quan hệ đối tượng (ORD - Object ralationship diagram).
+		Biểu đồ use case tổng quan, mô tả chi tiết các use case (trình bày dưới dạng bảng)"
+
+hệ thống của tôi bắt buộc phải có ít nhất 3 phân hệ (Module) cốt lõi và có sự tham gia của ít nhất 3 đối tượng người dùng (Actors) khác nhau.
+
+
+tôi muốn tài liệu được viết bằng tiếng việt và chỉ cần ghi nhận trạng thái thanh toán thủ công/ chuyển khoản chưa cần tích hợp cổng thanh toàn bên thứ 3
+
